@@ -3,6 +3,20 @@
     <channel>
         <title>Lernstand</title>
         <item>
+            <title>0.4.1</title>
+            <pubDate>Sat, 26 Dec 2026 20:43:50 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Probelauf für Updates
+
+- Diese Version prüft, ob Updates aus der App heraus bei dir ankommen. An den Auswertungen ändert sich nichts.
+- Wenn du das hier liest und danach „Lernstand 0.4.1“ unter „Über Lernstand“ steht, hat alles geklappt.
+]]></description>
+            <enclosure url="https://github.com/madakas/lernstand-releases/releases/download/v0.4.1/Lernstand-0.4.1.zip" length="7502354" type="application/octet-stream" sparkle:edSignature="7v/EV4UEUBF2zKn8rTqj5RbaY6flArqYFM2BmtqxhqNmXUcRjMrnDq90UJb9YB9Rzb2SdaAsBBFCRbtwNGYvCA=="/>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Sat, 26 Dec 2026 20:24:09 +0100</pubDate>
             <sparkle:version>4</sparkle:version>
