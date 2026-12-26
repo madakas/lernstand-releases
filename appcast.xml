@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Lernstand</title>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Sat, 26 Dec 2026 20:24:09 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Updates in der App
+
+- Lernstand sucht jetzt selbst nach neuen Versionen und bietet sie dir an. Klick auf „Installieren“ und danach auf „Installieren und App neu starten“. Deine Daten bleiben erhalten.
+- Selbst nachsehen kannst du jederzeit im Menü „Lernstand“ unter „Nach Updates suchen …“.
+- Wenn du das nicht möchtest, schaltest du die automatische Suche in den Einstellungen aus. Übertragen werden dabei keine Daten aus Lernstand.
+
+## Auch neu seit den ersten Versionen
+
+- **Höchstwert:** Hat ein Kind in einem Bereich alles richtig, steht dort „Am Höchstwert“. Ein solcher Wert gilt nie als gefallen, auch wenn der T-Wert im nächsten Test niedriger liegt.
+- **Wiederholung:** Schreibt die Klasse denselben Test noch einmal, vergleicht Lernstand die richtig gelösten Aufgaben statt der T-Werte.
+]]></description>
+            <enclosure url="https://github.com/madakas/lernstand-releases/releases/download/v0.4.0/Lernstand-0.4.0.zip" length="7502349" type="application/octet-stream" sparkle:edSignature="6+Y/Hw67AuIsEa4K/2eKNbGfQYqvYEOHjNBtcC5TAXFZ9/25uc3usYCCy+3MQ0cIaw5zguuiHQLfAEQE+4MxAQ=="/>
+        </item>
+    </channel>
+</rss>
