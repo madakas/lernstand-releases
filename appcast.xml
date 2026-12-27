@@ -3,6 +3,25 @@
     <channel>
         <title>Lernstand</title>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Sun, 27 Dec 2026 10:01:17 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Behoben
+
+- **Leere Seitenleiste:** Gab es von einem Test nur eine Messung und du hast „Stand und Entwicklung“ oder „Verlauf“ geöffnet, verschwanden links deine Klassen. Das passiert nicht mehr.
+- **Verschwundene Spalte rechts:** Hattest du ein Kind gewählt und dann den Test oder die Messung gewechselt, konnte die Spalte mit seinen Werten fehlen. Jetzt bleibt sie stehen.
+
+## Geändert
+
+- **„Stand und Entwicklung“ und „Verlauf“** kannst du erst wählen, wenn es von einem Test zwei Messungen gibt. Vorher sind sie ausgegraut. Sobald du die zweite Messung einliest, sind sie da.
+- Wechselst du aus einer der beiden Ansichten zu einem Test mit nur einer Messung, zeigt Lernstand dir das Klassenbild.
+]]></description>
+            <enclosure url="https://github.com/madakas/lernstand-releases/releases/download/v0.6.1/Lernstand-0.6.1.zip" length="7847423" type="application/octet-stream" sparkle:edSignature="rY+rKk11/edf/jOy6ESRfEBloh3IqBBM6x/qKyjo7F6PFakYIzy24ELl5w/gFM83TbCMVTv2XKjkiVBw3TWMBg=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Sun, 27 Dec 2026 09:16:27 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
