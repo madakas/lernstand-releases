@@ -3,6 +3,27 @@
     <channel>
         <title>Lernstand</title>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Sun, 27 Dec 2026 12:15:02 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Neu
+
+- **Ruhige Leiste oben:** Klasse und Test, die vier Ansichten und der Import stehen jetzt immer am selben Platz, egal welchen Test, welche Ansicht oder welches Kind du wählst. Der Import ist nur noch ein Symbol. „PDF importieren …“ findest du weiter im Menü „Ablage“, und du kannst ein PDF wie bisher ins Fenster ziehen.
+- **Eine Zeile über dem Inhalt:** Links wählst du die Messung und siehst, wie viele Kinder dabei waren. Rechts wählst du unter „Werte als“, ob du T-Werte oder Prozentränge sehen willst. Deine Wahl gilt für alle Klassen und Tests.
+- Zwischen T-Wert und Prozentrang wechselst du auch mit ⇧⌘P oder im Menü „Darstellung“.
+- „Verlauf“ zeigt immer alle Messungen. Deshalb kannst du dort keine einzelne mehr löschen. Das geht in den anderen drei Ansichten.
+
+## Behoben
+
+- Die Spalte rechts zeigt ein Kind erst, wenn alle seine Werte da sind. Beim Wechsel der Skala stehen dort nie mehr T-Werte neben Prozenträngen von vorher.
+- Das Fenster wird nicht mehr von selbst breiter, wenn die Klassenliste links breit ist und du ein Kind auswählst.
+]]></description>
+            <enclosure url="https://github.com/madakas/lernstand-releases/releases/download/v0.7.0/Lernstand-0.7.0.zip" length="7867766" type="application/octet-stream" sparkle:edSignature="vzSXdaWMtGNwijeqKxkEF2aHTUPJ0MzlaHMDei9hiyWTNIOrz4nqX32xn9bqnJqW+JJlShqKQRa4zfm467JGDA=="/>
+        </item>
+        <item>
             <title>0.6.2</title>
             <pubDate>Sun, 27 Dec 2026 11:24:52 +0100</pubDate>
             <sparkle:version>9</sparkle:version>
