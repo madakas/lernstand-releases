@@ -3,6 +3,28 @@
     <channel>
         <title>Lernstand</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Sun, 27 Dec 2026 08:11:30 +0100</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lesen und Rechtschreiben
+
+- **Neue Tests:** Neben dem Mathematiktest LRP liest Lernstand jetzt auch den Lesetest PLT und die Rechtschreibprobe HSP ein. Zieh den Klassenbericht wie gewohnt ins Fenster.
+- **Fächer in der Seitenleiste:** Gibt es zu einer Klasse mehrere Tests, stehen sie unter ihrem Namen: „Mathematik · LRP“, „Lesen · PLT“, „Rechtschreiben · HSP“. Ein Klick wechselt, das gewählte Kind bleibt gewählt.
+- **Andere Tests beim Kind:** In der Spalte rechts siehst du, wo das Kind in den anderen Fächern zuletzt stand. Ein Klick auf die Überschrift öffnet diesen Test.
+- Verglichen wird nur innerhalb eines Tests, nie zwischen den Fächern.
+- „Stand und Entwicklung“ und „Verlauf“ füllen sich ab der zweiten Messung im selben Test. Vorher steht dort nur ein Hinweis.
+- Ideen gibt es bisher nur für Mathematik.
+
+## Behoben
+
+- **Klassenbild:** Hatten in einem Bereich alle Kinder einen Wert, standen die Punkte dieser Zeile zu weit rechts neben der Skala. Die Zahlen und Farben stimmten. Jetzt sitzen auch die Punkte richtig.
+]]></description>
+            <enclosure url="https://github.com/madakas/lernstand-releases/releases/download/v0.5.0/Lernstand-0.5.0.zip" length="7665016" type="application/octet-stream" sparkle:edSignature="iQh5dJp9dBoWYW5vHjDAQsZQ5hsl/JeFRfyU3sSr+B4xL0EzvPxv21rRMefqL4ArVGWvZRgE5zurs3ZtFM5YBQ=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Sat, 26 Dec 2026 20:43:50 +0100</pubDate>
             <sparkle:version>5</sparkle:version>
