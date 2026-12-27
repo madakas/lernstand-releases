@@ -3,6 +3,32 @@
     <channel>
         <title>Lernstand</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Sun, 27 Dec 2026 09:16:27 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## T-Wert oder Prozentrang
+
+- **Neuer Umschalter:** Oben im Fenster wählst du zwischen „T-Wert“ und „Prozentrang“. Die Wahl gilt für alle Diagramme und Zahlenspalten, und Lernstand merkt sie sich. In schmalen Fenstern steht dort „T“ und „PR“.
+- **Prozentrang heißt:** So viele von 100 Vergleichskindern waren gleich gut oder schwächer. Lernstand übernimmt ihn aus dem Bericht.
+- **Farben und Veränderungen** richten sich weiter nach dem T-Wert, auch wenn du Prozentränge ansiehst. Orange heißt also immer: T-Wert unter 40. Prozentränge haben keine gleichen Abstände und taugen deshalb nicht dafür, Veränderungen zu beurteilen.
+- **Messband:** Das gibt es nur beim T-Wert.
+- **Beide Zahlen beim Kind:** Die Spalte rechts zeigt immer beides, groß die gewählte Zahl und klein die andere.
+
+## Das Handbuch
+
+- Im Menü „Hilfe“ findest du jetzt das „Lernstand-Handbuch“ (⌘?). Es erklärt kurz und mit Beispielen, was T-Wert, Prozentrang, Messband und Höchstwert bedeuten, wann eine Veränderung „deutlich“ heißt und was du in den Ansichten siehst.
+- **Kleines „?“:** In den Ansichten und neben dem Umschalter führt es dich gleich zum passenden Kapitel.
+
+## Geändert
+
+- In schmaleren Fenstern haben „Messung“ und „PDF importieren“ in der Titelleiste nur noch ein Symbol. Das Datum der Messung steht dann unter dem Namen der Klasse.
+]]></description>
+            <enclosure url="https://github.com/madakas/lernstand-releases/releases/download/v0.6.0/Lernstand-0.6.0.zip" length="7846343" type="application/octet-stream" sparkle:edSignature="vQwzVBXabdm5u4Uc1qrH1FdNz/DzOks2FtViWFQW6c/FOd4c9J9wNuf1thgzaz5ptV6LuVtvUPt5bHwtcKdyBA=="/>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Sun, 27 Dec 2026 08:11:30 +0100</pubDate>
             <sparkle:version>6</sparkle:version>
